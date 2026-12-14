@@ -1,4 +1,4 @@
-# Season shapes fungal enrichment on riverine microplastics relative to co-collected natural particles
+# Seasonal warming drives fungal accumulation on riverine microplastics but not on co-collected natural particles
 
 Code and derived data for the paper. The analysis is a reanalysis of publicly
 archived shotgun metagenomes. No new sequencing was performed.
@@ -13,8 +13,8 @@ Accessions for the wider corpus of 859 archived runs are listed in
 ## Directory structure
 
 ```
-tables/            Tables S1-S25 and the external inputs they are built from
-figures/           Figures 1-4 and S1-S12, as PNG and PDF, main figures also TIFF
+tables/            Tables S1-S27 and the external inputs they are built from
+figures/           Figures 1-5 and S1-S12, as PNG and PDF, main figures also TIFF
 scripts/analysis/  runs from tables/ alone, on a laptop
 scripts/pipeline/  read processing and classification, needs the raw corpus
 MANIFEST_md5.txt   checksum of every file
@@ -51,10 +51,12 @@ python3 scripts/analysis/01_check_main_values.py
 | `07_crossstudy_dates.py` | joins sampling months and season into Table S3 and checks the single-timepoint claim |
 | `08_bacterial_contrast.py` | bounds the technical contribution to the winter result using the bacterial contrast on the same blocks |
 | `09_residual_diagnostics.py` | residual normality and equality of variance, and refits on ranks and site-demeaned differences, appended to Table S10 |
-| `10_figure1_figure4.py` | Figure 1 and Figure 4 |
-| `11_figure2.py` | Figure 2 |
-| `12_figure3.py` | Figure 3 |
+| `10_figure1_figure4.py` | Figure 1 and Figure 5 |
+| `11_figure2.py` | Figure 3 |
+| `12_figure3.py` | Figure 4 |
 | `13_supporting_figures.py` | Figures S1 to S12, and Tables S11 and S23 |
+| `14_arm_decomposition.py` | decomposes the seasonal contrast into the microplastic, natural-particle and river-water arms; reproduces the published 0.443x and 5.470x as a positive control before anything else, then writes Tables S26 and S27 |
+| `15_figure2.py` | Figure 2 |
 
 Scripts 01 to 04, 07 to 09, 12 and 13 recompute each value they report and
 compare it with the published one. Every one of them prints a count of checks and
@@ -120,3 +122,10 @@ On macOS, `md5 -q` replaces `md5sum`.
 
 Code is released under the MIT Licence. Derived data tables and figures are
 released under CC BY 4.0.
+
+## Version history
+
+| version | date | change |
+|---|---|---|
+| v1.0.0 | 2026-11-26 | first release |
+| v1.1.0 | 2026-12-11 | adds the arm decomposition: new Figure 2, Tables S26 and S27, and `scripts/analysis/14_arm_decomposition.py`. Old Figures 2-4 are renumbered 3-5. Title updated to match the manuscript. |

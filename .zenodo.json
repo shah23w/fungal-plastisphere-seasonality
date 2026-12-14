@@ -1,7 +1,7 @@
 {
-  "title": "Season shapes fungal enrichment on riverine microplastics relative to co-collected natural particles: analysis code and derived data",
+  "title": "Seasonal warming drives fungal accumulation on riverine microplastics but not on co-collected natural particles: analysis code and derived data",
   "upload_type": "software",
-  "description": "Analysis code, derived data tables and figures for <em>Season shapes fungal enrichment on riverine microplastics relative to co-collected natural particles</em>. The analysis is a reanalysis of publicly archived shotgun metagenomes; no new sequencing was performed. Sequence data are archived under NCBI BioProjects PRJNA1159715 and PRJNA1330252.",
+  "description": "Analysis code, derived data tables and figures for <em>Seasonal warming drives fungal accumulation on riverine microplastics but not on co-collected natural particles</em>. The analysis is a reanalysis of publicly archived shotgun metagenomes; no new sequencing was performed. Sequence data are archived under NCBI BioProjects PRJNA1159715 and PRJNA1330252.",
   "license": "mit",
   "access_right": "open",
   "creators": [
@@ -45,5 +45,6 @@
     "metagenomics",
     "antifungal resistance",
     "Pichia kudriavzevii"
-  ]
+  ],
+  "version": "v1.1.0"
 }

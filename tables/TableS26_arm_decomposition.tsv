@@ -1,0 +1,13 @@
+arm	arm_description	analysis	estimate_log2	fold	t	P	P_wilcoxon	sites_in_direction
+MP	microplastic	winter to summer, paired within site	3.8754	14.676	5.929	3.7e-05	0.000122	14/15
+MP	microplastic	spring to summer, paired within site (one deposit)	2.7013	6.504	3.484	0.003652	0.002625	12/15
+MP	microplastic	within-site slope vs water temperature, all four seasons	0.3737		6.227	2.2e-05		14/15
+MP	microplastic	within-site slope vs water temperature, PRJNA1330252 only	0.6274		3.17	0.006809		14/15
+NP	natural particle	winter to summer, paired within site	-0.3816	0.768	-0.415	0.68466	0.890381	9/15
+NP	natural particle	spring to summer, paired within site (one deposit)	-0.5801	0.669	-0.932	0.366986	0.524475	7/15
+NP	natural particle	within-site slope vs water temperature, all four seasons	-0.0381		-0.389	0.702819		9/15
+NP	natural particle	within-site slope vs water temperature, PRJNA1330252 only	-0.2471		-1.015	0.327191		8/15
+RW	river water	winter to summer, paired within site	-0.3437	0.788	-0.641	0.532152	0.454285	7/15
+RW	river water	spring to summer, paired within site (one deposit)	-0.488	0.713	-0.931	0.367836	0.389404	6/15
+RW	river water	within-site slope vs water temperature, all four seasons	-0.0108		-0.18	0.859763		8/15
+RW	river water	within-site slope vs water temperature, PRJNA1330252 only	-0.2949		-1.612	0.1292		5/15
